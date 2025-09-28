@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sorting</title>
+</head>
+<body>
+    <button onclick ="sorting()">sort</button>
+    <button onclick="reversing()">reverse</button>
+    <h1 id="result"></h1>
+    <script>
+var fruits=["dragonfruits","chestsnuts","apple","orange","banana" ]
+
+function sorting(){
+    sorted=fruits.sort()
+    document.getElementById("result").innerHTML=sorted
+}
+
+    function reversing() {
+        reverse = fruits.reverse()
+        document.getElementById("result").innerHTML = reverse
+    }
+
+
+
+    </script>
+</body>
+</html>
